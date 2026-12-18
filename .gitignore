@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.mp3
+*.m4a
+*.mp4
+*.json
+!package.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
