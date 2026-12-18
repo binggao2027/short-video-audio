@@ -1,0 +1,3 @@
+# 运行时只依赖 Python 3.9+ 标准库；ffmpeg 用于转码 / 裁剪。
+# imageio-ffmpeg 会自带一个静态 ffmpeg，免手工安装（Windows / macOS / Linux 都可用）。
+imageio-ffmpeg>=0.5.1
